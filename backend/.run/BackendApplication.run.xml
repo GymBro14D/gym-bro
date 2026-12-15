@@ -1,12 +1,10 @@
 <component name="ProjectRunConfigurationManager">
   <configuration default="false" name="BackendApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
-    <envs>
-      <env name="DB_URL" value="jdbc:postgresql://ep-flat-dew-bilzrza1-pooler.c-5.ap-southeast-1.aws.neon.tech:5432/neondb?sslmode=require&amp;channel_binding=require" />
-      <env name="DB_USERNAME" value="neondb_owner" />
-      <env name="DB_PASSWORD" value="Ksk@2026" />
-    </envs>
     <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UnknownPolicyInFreeMode" />
     <module name="backend" />
+    <selectedOptions>
+      <option name="environmentVariables" />
+    </selectedOptions>
     <option name="SPRING_BOOT_MAIN_CLASS" value="com.crm.gymbro.backend.BackendApplication" />
     <extension name="coverage">
       <pattern>
