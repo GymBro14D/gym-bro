@@ -38,3 +38,5 @@ Thumbs.db
 # Local configuration
 application-local.properties
 application-local.yml
+# Local secrets (never commit)
+.env
